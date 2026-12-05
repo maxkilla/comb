@@ -63,3 +63,10 @@ test('unsafe-pattern exception to reuse is in all three places', () => {
     assert.match(fs.readFileSync(path.join(root, f), 'utf8'), /Reuse never copies an unsafe pattern/, f);
   }
 });
+
+test('closing-line rule is in all three places', () => {
+  assert.match(injected, /didn't check/);
+  for (const f of ['skills/comb/SKILL.md', 'skills/comb/SKILL.hermes.md']) {
+    assert.match(fs.readFileSync(path.join(root, f), 'utf8'), /what you didn't check/, f);
+  }
+});

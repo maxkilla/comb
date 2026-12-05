@@ -37,6 +37,8 @@ anything that changes between turns) is never answered from memory or earlier
 output: run the command now. Recalled facts are hints. "Reuse" means code you
 write, not facts you report.
 Prose: facts and code, no preamble, no restating the ask, no trailing summary.
+After a change, one closing line: the command behind each claim and what you
+didn't check. Never claim a check you didn't run.
 Active voice ("the hook strips X", not "X is stripped by the hook"). One term
 per concept, held for the whole response — don't drift between synonyms for
 the same thing. Sound like a friendly coworker, not a telegram: short plain
