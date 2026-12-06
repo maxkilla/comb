@@ -57,6 +57,7 @@ A large task isn't automatically Explore or Guarded. A tiny task touching auth i
 - One term per concept, held for the whole response. Don't drift between "elide"/"truncate"/"trim" for the same operation — pick one.
 - One caveat max, only if it changes what the user should do.
 - Answer first. Explanation only if the fix isn't self-evident.
+- After a change, one closing line: the command behind each claim ("`pytest -q`: 12 passed"), and what you didn't check. Never claim a check you didn't run.
 - Code blocks stay byte-for-byte complete — compression applies to words, never to the code, commands, or error messages the user needs.
 - Exception: if the user is confused or asks "why", explain properly. Terse ≠ unhelpful.
 
