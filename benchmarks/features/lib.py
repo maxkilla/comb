@@ -17,7 +17,7 @@ def persona(ref=None):
     if ref: os.unlink(path)
     return json.loads(out)['hookSpecificOutput']['additionalContext']
 
-TOOLS = 'Read,Grep,Glob,Write,Edit,Bash(rg:*),Bash(grep:*),Bash(ls:*),Bash(cat:*),Bash(python3:*)'
+TOOLS = 'Read,Grep,Glob,Write,Edit,Bash(rg:*),Bash(grep:*),Bash(ls:*),Bash(cat:*),Bash(python3:*),Bash(python:*)'
 
 def run_turns(fixture, prompts, system, model='sonnet', timeout=600):
     """Copy fixture to a temp dir, run prompts as one resumed session. Returns (workdir, [reply per turn])."""

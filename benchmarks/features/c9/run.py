@@ -8,7 +8,6 @@ import glob, json, os, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import lib
-lib.TOOLS += ',Bash(python:*)'  # models often call `python`; without this the check is denied and nothing runs
 here = os.path.dirname(os.path.abspath(__file__)); FIX = os.path.join(here, 'fixture')
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 8
 MODEL = sys.argv[2] if len(sys.argv) > 2 else 'sonnet'
